@@ -72,10 +72,12 @@ I'm a **Systems Engineer** with 4+ years of experience developing enterprise sof
 ---
 
 ## 📊 GitHub Stats
-
+ 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BryantJim&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BryantJim&layout=compact&theme=github_dark&hide_border=true" height="150" />
+  <img src="https://streak-stats.demolab.com?user=BryantJim&theme=github-dark&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BryantJim&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
 </p>
 
 ---
